@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suppliers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="suppliers.html" class="active">Suppliers</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Supplier Management</h1>
+        <form action="add_supplier.php" method="POST">
+            <label for="supplier-name">Supplier Name:</label>
+            <input type="text" id="supplier-name" name="supplier-name" required>
+
+            <label for="supplier-id">Supplier ID:</label>
+            <input type="text" id="supplier-id" name="supplier-id" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone" required>
+
+            <label for="items">List of Provided Items:</label>
+            <input type="text" id="items" name="items" required>
+
+            <button type="submit">Add Supplier</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Fast Food Management System</p>
+    </footer>
+</body>
+</html>

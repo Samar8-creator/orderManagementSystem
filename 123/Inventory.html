@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="suppliers.html">Suppliers</a></li>
+                <li><a href="orders.html">Orders</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="inventory.html" class="active">Inventory</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Inventory Management</h1>
+       <form action="add_inventory.php" method="POST">
+    <label for="item-name">Item Name:</label>
+    <input type="text" id="item-name" name="item-name" required>
+
+    <label for="item-id">Item ID:</label>
+    <input type="text" id="item-id" name="item-id" required>
+
+    <label for="quantity">Quantity in Stock:</label>
+    <input type="number" id="quantity" name="quantity" required>
+
+    <label for="supplier-id">Supplier ID:</label>
+    <input type="text" id="supplier-id" name="supplier-id" required>
+
+    <button type="submit">Add Item</button>
+</form>
+    </main>
+    <footer>
+        <p>&copy; 2024 Fast Food Management System</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="employees.html">Employees</a></li>
+                <li><a href="suppliers.html">Suppliers</a></li>
+                <li><a href="orders.html" class="active">Orders</a></li>
+                <li><a href="customers.html">Customers</a></li>
+                <li><a href="inventory.html">Inventory</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Order Management</h1>
+        <form action="add_order.php" method="POST">
+            <label for="order-id">Order ID:</label>
+            <input type="text" id="order-id" name="order-id" required>
+
+            <label for="customer-id">Customer ID:</label>
+            <input type="text" id="customer-id" name="customer-id" required>
+
+            <label for="order-date">Order Date:</label>
+            <input type="date" id="order-date" name="order-date" required>
+
+            <label for="total">Total Amount:</label>
+            <input type="number" id="total" name="total" required>
+
+            <label for="payment-method">Payment Method:</label>
+            <select id="payment-method" name="payment-method" required>
+                <option value="cash">Cash</option>
+                <option value="card">Card</option>
+            </select>
+
+            <button type="submit">Add Order</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Fast Food Management System</p>
+    </footer>
+</body>
+</html>
